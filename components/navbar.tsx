@@ -24,11 +24,11 @@ export default function Navbar() {
               <div className="w-10 h-10 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-lg flex items-center justify-center">
                 <BookOpen className="w-5 h-5 text-white" />
               </div>
-              <a href="/">
+              <Link href="/">
               <span className="text-xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
                 SkillDossier
               </span>
-              </a>
+              </Link>
             </div>
 
             {/* Desktop Navigation */}

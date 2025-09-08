@@ -38,7 +38,7 @@ export default function Hero() {
                       : 'text-gray-600 hover:text-gray-900'
                   }`}
                 >
-                  I'm a Learner
+                  I&apos;m a Learner
                 </button>
                 <button
                   onClick={() => setActiveTab('mentor')}
@@ -48,7 +48,7 @@ export default function Hero() {
                       : 'text-gray-600 hover:text-gray-900'
                   }`}
                 >
-                  I'm a Mentor
+                  I&apos;m a Mentor
                 </button>
               </div>
             </div>
@@ -57,7 +57,7 @@ export default function Hero() {
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-8 leading-tight">
               Build your future with{' '}
               <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
-                expert guidance
+                expert guidance 
               </span>
             </h1>
 
