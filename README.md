@@ -45,3 +45,18 @@ It is designed with a **modern, minimal, and responsive frontend** using **Next.
 
 ---
 
+## 🔧 Installation & Setup
+
+```bash
+# Clone repository
+git clone https://github.com/your-username/skilldossier.io.git
+
+# Navigate to project
+cd skilldossier.io
+
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+
