@@ -1,5 +1,5 @@
 
-Open [[http://localhost:3000](https://skilldossier-io.vercel.app/)](http://localhost:3000) with your browser to see the result.
+Open [(https://skilldossier-io.vercel.app/)] with your browser to see the result.
 
 # SkillDossier.io
 
