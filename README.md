@@ -1,24 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+Open [[http://localhost:3000](https://skilldossier-io.vercel.app/)](http://localhost:3000) with your browser to see the result.
 
-First, run the development server:
+# SkillDossier.io
+
+SkillDossier.io is a **career growth and mentorship platform** that connects learners with mentors and provides structured skill development pathways.  
+It is designed with a **modern, minimal, and responsive frontend** using **Next.js (App Router) + React + TailwindCSS**.
+
+---
+
+## 🚀 Features
+
+- **Navbar with navigation** → Mentors, Skills, Success Stories, About  
+- **Hero Section** → Engaging landing page introduction  
+- **Mentor Section** → Mentor profile cards with skills, ratings, and YouTube links  
+- **Skills Section** → Skill development pathways (Web Dev, Data Science, UI/UX, Cloud, etc.)  
+- **Student Success Stories** → Testimonial cards showcasing learner achievements  
+- **Footer** → Copyright and credit line  
+- **Responsive Design** → Works seamlessly across desktop, tablet, and mobile  
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework:** [Next.js 13+ (App Router)](https://nextjs.org/)  
+- **Frontend:** React, TypeScript  
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)  
+- **Icons:** [Lucide React](https://lucide.dev/) & [React Icons](https://react-icons.github.io/react-icons/)  
+- **Deployment:** Vercel / Netlify  
+
+---
+
+## 📂 Project Structure
+
+
+---
+
+## 📸 Screens & Sections
+
+1. **Home Page** → Hero + Navbar  
+2. **Mentors Page** → Cards with mentor details, YouTube links, and connect button  
+3. **Skills Page** → Skill cards with difficulty levels and pathways  
+4. **Success Stories** → Student testimonials with placement details  
+5. **Footer** → Copyright & credit  
+
+---
+
+## 🔧 Installation & Setup
 
 ```bash
+# Clone repository
+git clone https://github.com/your-username/skilldossier.io.git
+
+# Navigate to project
+cd skilldossier.io
+
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More
 
